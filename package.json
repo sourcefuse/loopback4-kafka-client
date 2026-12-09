@@ -11,7 +11,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "engines": {
-    "node": "22 || 24"
+    "node": "22 || 24 || 26"
   },
   "scripts": {
     "build": "lb-tsc",
@@ -64,10 +64,10 @@
     "@commitlint/cli": "^19.6.1",
     "@commitlint/config-conventional": "^19.6.0",
     "@istanbuljs/nyc-config-typescript": "^1.0.2",
-    "@loopback/build": "^12.0.11",
+    "@loopback/build": "^13.0.1",
     "@loopback/core": "^7.0.11",
-    "@loopback/eslint-config": "^16.0.1",
-    "@loopback/testlab": "^8.0.11",
+    "@loopback/eslint-config": "^17.0.0",
+    "@loopback/testlab": "^9.0.1",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/git": "^10.0.1",
@@ -75,7 +75,10 @@
     "@semantic-release/npm": "^13.1.5",
     "@semantic-release/release-notes-generator": "^14.1.0",
     "@types/kafkajs": "^1.9.0",
-    "@types/node": "^20.17.10",
+    "@types/node": "^22.19.0",
+    "@typescript-eslint/eslint-plugin": "~8.72.2",
+    "@typescript-eslint/parser": "~8.72.2",
+    "@typescript/native": "npm:typescript@~7.0.2",
     "commitizen": "^4.3.1",
     "cz-conventional-changelog": "^3.3.0",
     "cz-customizable": "^7.5.4",
@@ -88,7 +91,7 @@
     "simple-git": "^3.36.0",
     "source-map-support": "^0.5.21",
     "typedoc": "^0.28.19",
-    "typescript": "~5.7.2"
+    "typescript": "npm:@typescript/typescript6@~6.0.2"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
@@ -120,6 +123,10 @@
     },
     "swagger-stats-sf": {
       "uuid": "^11.1.1"
+    },
+    "cross-spawn": "^7.1.1",
+    "rate-limit-mongo": {
+      "mongodb": "^7.8.0"
     }
   },
   "config": {
